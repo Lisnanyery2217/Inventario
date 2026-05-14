@@ -1,0 +1,6 @@
+C:\Yuquita\Inventario\CapaEntidades\bin\Debug\CapaEntidades.dll
+C:\Yuquita\Inventario\CapaEntidades\bin\Debug\CapaEntidades.pdb
+C:\Yuquita\Inventario\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+C:\Yuquita\Inventario\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+C:\Yuquita\Inventario\CapaEntidades\obj\Debug\CapaEntidades.dll
+C:\Yuquita\Inventario\CapaEntidades\obj\Debug\CapaEntidades.pdb

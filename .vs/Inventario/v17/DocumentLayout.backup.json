@@ -1,0 +1,764 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Yuquita\\Inventario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|c:\\yuquita\\inventario\\capapresentacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|C:\\Yuquita\\Inventario\\capaentidades\\agregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\agregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\report1.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\report1.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frm_movimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frm_movimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frm_movimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frm_movimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmconsultarmvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmconsultarmvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmconsultarmvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmconsultarmvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|C:\\Yuquita\\Inventario\\capaentidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|C:\\Yuquita\\Inventario\\capadatos\\usuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\usuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|C:\\Yuquita\\Inventario\\capanegocio\\agregarusuariobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\agregarusuariobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|C:\\Yuquita\\Inventario\\capadatos\\agregarusuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\agregarusuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|C:\\Yuquita\\Inventario\\capadatos\\consultarmvmdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\consultarmvmdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|C:\\Yuquita\\Inventario\\capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|C:\\Yuquita\\Inventario\\capadatos\\clientesdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\clientesdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|C:\\Yuquita\\Inventario\\capaentidades\\consultarmvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\consultarmvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|C:\\Yuquita\\Inventario\\capanegocio\\consultarmvmbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\consultarmvmbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|C:\\Yuquita\\Inventario\\capanegocio\\clientesbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\clientesbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|C:\\Yuquita\\Inventario\\capanegocio\\movimientobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\movimientobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|C:\\Yuquita\\Inventario\\capaentidades\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|C:\\Yuquita\\Inventario\\capadatos\\movimientodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\movimientodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|C:\\Yuquita\\Inventario\\capaentidades\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|C:\\Yuquita\\Inventario\\capadatos\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|C:\\Yuquita\\Inventario\\capaentidades\\detallemovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\detallemovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|C:\\Yuquita\\Inventario\\capanegocio\\productobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\productobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|C:\\Yuquita\\Inventario\\capaentidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frmprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|C:\\Yuquita\\Inventario\\capanegocio\\proveedorbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\proveedorbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|C:\\Yuquita\\Inventario\\capadatos\\proveedordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\proveedordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|C:\\Yuquita\\Inventario\\capaentidades\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{986942E4-A9F7-4D8D-831A-1C4232D87659}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|C:\\Yuquita\\Inventario\\capanegocio\\categor\u00EDabll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7E81F58-65E4-48D1-85D6-47212E98ABD1}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\categor\u00EDabll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Yuquita\\Inventario\\capapresentacion\\frm_movimientos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA82AEBA-928E-41ED-81E4-3187A87C9270}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frm_movimientos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|C:\\Yuquita\\Inventario\\capadatos\\categoriadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA7C328D-0041-41EA-85AA-C42B6CFBE7BF}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\categoriadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T13:28:09.886Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Report1.rdlc [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\Report1.rdlc",
+              "RelativeDocumentMoniker": "CapaPresentacion\\Report1.rdlc",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\Report1.rdlc [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\Report1.rdlc [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-04-07T04:00:39.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmReporte.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmReporte.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmReporte.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmReporte.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmReporte.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:59:35.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Frm_Movimientos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\Frm_Movimientos.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\Frm_Movimientos.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\Frm_Movimientos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\Frm_Movimientos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T13:34:29.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AgregarUsuario.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaEntidades\\AgregarUsuario.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\AgregarUsuario.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaEntidades\\AgregarUsuario.cs",
+              "RelativeToolTip": "CapaEntidades\\AgregarUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:59:00.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmLogin.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:19:53.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmPrincipal.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmPrincipal.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmPrincipal.cs",
+              "ViewState": "AgIAAD4AAAAA0szMzMwmwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T23:52:49.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Frm_Movimientos.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\Frm_Movimientos.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\Frm_Movimientos.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\Frm_Movimientos.cs",
+              "RelativeToolTip": "CapaPresentacion\\Frm_Movimientos.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAAAwwNkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T22:21:36.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmLogin.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmLogin.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T18:08:36.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\App.config",
+              "RelativeDocumentMoniker": "CapaPresentacion\\App.config",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\App.config",
+              "RelativeToolTip": "CapaPresentacion\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-13T11:47:31.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmClientes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmClientes.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmClientes.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmClientes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmClientes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:26:22.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmProducto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmProducto.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmProducto.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmProducto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmProducto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T22:55:06.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmConsultarMvm.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmConsultarMvm.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmConsultarMvm.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmConsultarMvm.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmConsultarMvm.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:39:16.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmConsultarMvm.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmConsultarMvm.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmConsultarMvm.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmConsultarMvm.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmConsultarMvm.cs",
+              "ViewState": "AgIAACkAAACA+P////8fwD4AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:39:18.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmCategoria.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmCategoria.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmCategoria.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmCategoria.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmCategoria.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T22:08:00.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\Program.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\Program.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\Program.cs",
+              "RelativeToolTip": "CapaPresentacion\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T18:14:03.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmAgregarUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmAgregarUsuario.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmAgregarUsuario.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmAgregarUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmAgregarUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T18:00:08.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaEntidades\\Usuario.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Usuario.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaEntidades\\Usuario.cs",
+              "RelativeToolTip": "CapaEntidades\\Usuario.cs",
+              "ViewState": "AgIAAAUAAAAAMjMzMzMLwBEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T18:20:11.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmReporte.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmReporte.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmReporte.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmReporte.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmReporte.cs",
+              "ViewState": "AgIAACEAAAAAZGZmZmYnwDYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:59:38.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UsuarioDAL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaDatos\\UsuarioDAL.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\UsuarioDAL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaDatos\\UsuarioDAL.cs",
+              "RelativeToolTip": "CapaDatos\\UsuarioDAL.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAUwDYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T01:04:38.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FrmProducto.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmProducto.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmProducto.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmProducto.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmProducto.cs",
+              "ViewState": "AgIAALUAAAAAzszMzEw2wMkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T22:55:27.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FrmClientes.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmClientes.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmClientes.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmClientes.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmClientes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:04:22.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FrmCategoria.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmCategoria.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmCategoria.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmCategoria.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmCategoria.cs",
+              "ViewState": "AgIAAHsAAAAAMzMzMzMkwBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T02:39:14.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FrmAgregarUsuario.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmAgregarUsuario.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmAgregarUsuario.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmAgregarUsuario.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmAgregarUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T19:01:26.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AgregarUsuarioBLL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaNegocio\\AgregarUsuarioBLL.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\AgregarUsuarioBLL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaNegocio\\AgregarUsuarioBLL.cs",
+              "RelativeToolTip": "CapaNegocio\\AgregarUsuarioBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:59:23.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AgregarUsuarioDAL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaDatos\\AgregarUsuarioDAL.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\AgregarUsuarioDAL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaDatos\\AgregarUsuarioDAL.cs",
+              "RelativeToolTip": "CapaDatos\\AgregarUsuarioDAL.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAA6wEUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:58:31.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ConsultarMvmDAL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaDatos\\ConsultarMvmDAL.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ConsultarMvmDAL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaDatos\\ConsultarMvmDAL.cs",
+              "RelativeToolTip": "CapaDatos\\ConsultarMvmDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T20:07:04.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ClientesDAL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaDatos\\ClientesDAL.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ClientesDAL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaDatos\\ClientesDAL.cs",
+              "RelativeToolTip": "CapaDatos\\ClientesDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:24:35.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaDatos\\Conexion.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Conexion.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaDatos\\Conexion.cs",
+              "RelativeToolTip": "CapaDatos\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T19:12:19.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ConsultarMvmBLL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaNegocio\\ConsultarMvmBLL.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\ConsultarMvmBLL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaNegocio\\ConsultarMvmBLL.cs",
+              "RelativeToolTip": "CapaNegocio\\ConsultarMvmBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T20:08:08.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ConsultarMvm.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaEntidades\\ConsultarMvm.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\ConsultarMvm.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaEntidades\\ConsultarMvm.cs",
+              "RelativeToolTip": "CapaEntidades\\ConsultarMvm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T20:07:41.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ClientesBLL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaNegocio\\ClientesBLL.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\ClientesBLL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaNegocio\\ClientesBLL.cs",
+              "RelativeToolTip": "CapaNegocio\\ClientesBLL.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:25:50.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MovimientoBLL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaNegocio\\MovimientoBLL.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\MovimientoBLL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaNegocio\\MovimientoBLL.cs",
+              "RelativeToolTip": "CapaNegocio\\MovimientoBLL.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T19:06:49.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Movimiento.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaEntidades\\Movimiento.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Movimiento.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaEntidades\\Movimiento.cs",
+              "RelativeToolTip": "CapaEntidades\\Movimiento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T19:08:21.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MovimientoDAL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaDatos\\MovimientoDAL.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\MovimientoDAL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaDatos\\MovimientoDAL.cs",
+              "RelativeToolTip": "CapaDatos\\MovimientoDAL.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAuwEsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T21:15:40.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Clientes.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaEntidades\\Clientes.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Clientes.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaEntidades\\Clientes.cs",
+              "RelativeToolTip": "CapaEntidades\\Clientes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:25:26.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ProductoDAL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaDatos\\ProductoDAL.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ProductoDAL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaDatos\\ProductoDAL.cs",
+              "RelativeToolTip": "CapaDatos\\ProductoDAL.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T23:54:11.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DetalleMovimiento.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaEntidades\\DetalleMovimiento.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\DetalleMovimiento.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaEntidades\\DetalleMovimiento.cs",
+              "RelativeToolTip": "CapaEntidades\\DetalleMovimiento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T14:24:33.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaEntidades\\Producto.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Producto.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaEntidades\\Producto.cs",
+              "RelativeToolTip": "CapaEntidades\\Producto.cs",
+              "ViewState": "AgIAAAUAAACgMjMzMzMrwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T23:53:05.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ProductoBLL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaNegocio\\ProductoBLL.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\ProductoBLL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaNegocio\\ProductoBLL.cs",
+              "RelativeToolTip": "CapaNegocio\\ProductoBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T19:30:30.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FrmPrincipal.Designer.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmPrincipal.Designer.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmPrincipal.Designer.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\FrmPrincipal.Designer.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmPrincipal.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T00:31:52.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ProveedorBLL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaNegocio\\ProveedorBLL.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\ProveedorBLL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaNegocio\\ProveedorBLL.cs",
+              "RelativeToolTip": "CapaNegocio\\ProveedorBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T23:56:21.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProveedorDAL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaDatos\\ProveedorDAL.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ProveedorDAL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaDatos\\ProveedorDAL.cs",
+              "RelativeToolTip": "CapaDatos\\ProveedorDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T23:55:33.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaEntidades\\Proveedor.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\Proveedor.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaEntidades\\Proveedor.cs",
+              "RelativeToolTip": "CapaEntidades\\Proveedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T23:53:22.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Frm_Movimientos.Designer.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaPresentacion\\Frm_Movimientos.Designer.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\Frm_Movimientos.Designer.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaPresentacion\\Frm_Movimientos.Designer.cs",
+              "RelativeToolTip": "CapaPresentacion\\Frm_Movimientos.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T20:14:57.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Categor\u00EDaBLL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaNegocio\\Categor\u00EDaBLL.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\Categor\u00EDaBLL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaNegocio\\Categor\u00EDaBLL.cs",
+              "RelativeToolTip": "CapaNegocio\\Categor\u00EDaBLL.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T15:22:58.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CategoriaDAL.cs",
+              "DocumentMoniker": "C:\\Yuquita\\Inventario\\CapaDatos\\CategoriaDAL.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\CategoriaDAL.cs",
+              "ToolTip": "C:\\Yuquita\\Inventario\\CapaDatos\\CategoriaDAL.cs",
+              "RelativeToolTip": "CapaDatos\\CategoriaDAL.cs",
+              "ViewState": "AgIAABMAAACAMzMzMzMYwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T15:20:34.801Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
